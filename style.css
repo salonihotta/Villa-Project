@@ -117,7 +117,8 @@ body {
 }
 .detailsbox {
   width: 100%;
-  padding: 25px;
+  height: 100%;
+  padding: 20px;
   border-radius: 5px;
   background-color: white;
   box-shadow: 0 0 20px #00000094;
@@ -162,6 +163,7 @@ body {
   padding: 10px 15px;
   border: none;
   margin-top: 60px;
+  margin-right: 16px;
 }
 .category-buttons button:hover {
   background-color: orangered;
