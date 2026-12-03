@@ -6,6 +6,26 @@
 body {
   color: black;
 }
+.top-bar {
+  padding: 2px 0;
+  border-bottom: 1px solid rgb(164, 162, 162);
+}
+.contact-info img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  /* margin-right: 2px; */
+}
+.location-icon {
+  margin-left: 10px;
+}
+.social-icons img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  margin-left: 5px;
+}
+
 .navbar-brand {
   font-size: 25px;
   display: flex;
@@ -23,9 +43,10 @@ body {
   border-radius: 50px;
   color: rgb(255, 98, 0);
   display: flex;
-  padding: 5px;
+  padding: 0px;
   border: none;
   align-items: center;
+  margin-left: 30px;
 }
 .Visit:hover {
   color: rgba(255, 98, 0, 0.724);
@@ -44,6 +65,8 @@ body {
   height: 25px;
   object-fit: contain;
 }
+
+/* home */
 .villa {
   height: 550px;
   color: white;
@@ -67,11 +90,12 @@ body {
 }
 .featured-section {
   background-color: whitesmoke;
-  padding: 50px;
+  padding: 80px 0;
+  /* width: 100%; */
 }
 .image {
   width: 100%;
-  height: 400px;
+  height: 450px;
   object-fit: contain;
 }
 .featured {
@@ -82,6 +106,9 @@ body {
   font-weight: bold;
   margin-bottom: 20px;
 }
+.accordion {
+  width: 100%;
+}
 .accordion-button {
   color: black;
 }
@@ -89,6 +116,7 @@ body {
   color: rgb(255, 81, 0);
 }
 .detailsbox {
+  width: 100%;
   padding: 25px;
   border-radius: 5px;
   background-color: white;
@@ -97,10 +125,44 @@ body {
 .detailsitem {
   display: flex;
   align-items: center;
-  padding: 10px;
+  padding: 10px 0;
   gap: 10px;
+  width: 100%;
 }
 .detailsitem img {
   width: 50px;
   height: 50px;
+}
+
+/* properties */
+.banner {
+  position: relative;
+  overflow: hidden;
+}
+.banner-content {
+  position: absolute;
+  top: 30%;
+  left: 45%;
+  color: white;
+  text-align: center;
+}
+.banner-content span {
+  background-color: whitesmoke;
+  color: black;
+  padding: 10px;
+}
+.banner-content h1 {
+  font-weight: bolder;
+  margin-top: 35px;
+}
+.category-buttons button {
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  margin-top: 60px;
+}
+.category-buttons button:hover {
+  background-color: orangered;
 }

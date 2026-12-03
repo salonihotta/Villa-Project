@@ -1,122 +1,203 @@
 <!doctype html>
 <html lang="en">
-    <head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Villa- Real Estate Website</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
 
     <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container d-flex justify-content-between">
+        <div class="contact-info">
+          <img
+            src="./images/email-icon.png"
+            alt="Email"
+            class="text-bs-secondary-color"
+          />info@company.com
+        </div>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="facebook" />
+          <img src="images/social.png" alt="Twitter" />
+          <img src="images/instagram (1).png" alt="instagram" />
+          <img src="images/linkedin.png" alt="LinkedIn" />
+        </div>
+      </div>
+    </div>
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg bg-white">
       <div class="container">
         <a class="navbar-brand fw-bold" href="#">VILLA</a>
-          <div class="navbar-nav">
-            <a class="nav-link active" aria-current="page" href="#home">Home</a>
-            <a class="nav-link" href="#">Properties</a>
-            <a class="nav-link" href="#">Property Details</a>
-            <a class="nav-link" href="#">Contact Us</a>
-            <button class="Visit">
-                <span class="icon"> <img src="./images/calendar icon.png" alt=""></span>
-                <span>Schedule a Visit</span>
-            </button>
-          </div>
+        <div class="navbar-nav">
+          <a class="nav-link active" aria-current="page" href="./home.html"
+            >Home</a
+          >
+          <a class="nav-link" href="./properties.html">Properties</a>
+          <a class="nav-link" href="./propertydetails.html">Property Details</a>
+          <a class="nav-link" href="./contact.html">Contact Us</a>
+          <button class="Visit">
+            <span class="icon">
+              <img src="./images/calendar icon.png" alt=""
+            /></span>
+            <span>Schedule a Visit</span>
+          </button>
         </div>
       </div>
     </nav>
     <!--section 1-->
     <section class="villa">
-        <div>
-            <span class="small-label">Toronto, Canada</span>
-            <h1>HURRY! <br> GET THE BEST <br> VILLA FOR YOU</h1>
-
-        </div>
+      <div>
+        <span class="small-label">Toronto, Canada</span>
+        <h1>
+          HURRY! <br />
+          GET THE BEST <br />
+          VILLA FOR YOU
+        </h1>
+      </div>
     </section>
     <!-- Featured section -->
     <section class="featured-section">
-        <div class="row align-items-center">
-            <div class="col-md-3">
-                <img class="image" src="images/featured.jpg" alt="Apt">
-            </div>
-            <div class="col-lg-4 col md-4">
-                <p class="featured">|FEATURED</p>
-                <h2>Best Apartment <br> & Sea View</h2>
-                <br>
-                <!-- <h5 class="useful">Best useful links?</h5>
+      <div class="row align-items-center">
+        <div class="col col-md-4">
+          <img class="image" src="images/featured.jpg" alt="Apt" />
+        </div>
+        <div class="col col-md-4">
+          <p class="featured">|FEATURED</p>
+          <h2>
+            Best Apartment <br />
+            & Sea View
+          </h2>
+          <br />
+          <!-- <h5 class="useful">Best useful links?</h5>
                 <br>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi rerum similique voluptates sint ipsa distinctio praesentium unde velit consequatur ipsum facere enim, recusandae dolore necessitatibus! Beatae dolores animi numquam nihil!
                 </p>
                 <p>How does this work?</p>
-                <p>Why is Villa Agency the best?</p>
-            </div> -->
-            <div class="accordion" id="accordionPanelsStayOpenExample">
-                <div class="accordion-item">
-                    <h2 class="accordion-header">
-                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" > Best useful links?
-                    </button>
-                    </h2>
-                    <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
-                        <div class="accordion-body">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati repellendus ipsa, voluptatum officia totam sunt minima deserunt at amet sequi architecto ipsum, corporis, dicta praesentium tempora magnam quaerat labore nulla.</div>
-                    </div>
+                <p>Why is Villa Agency the best?</p>-->
+          <!-- Accordion -->
+          <div class="accordion" id="accordionPanelsStayOpenExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#panelsStayOpen-collapseOne"
+                  aria-expanded="true"
+                >
+                  Best useful links?
+                </button>
+              </h2>
+              <div
+                id="panelsStayOpen-collapseOne"
+                class="accordion-collapse collapse show"
+              >
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Obcaecati repellendus ipsa, voluptatum officia totam sunt
+                  minima deserunt at amet sequi architecto ipsum, corporis,
+                  dicta praesentium tempora magnam quaerat labore nulla.
                 </div>
-                <div class="accordion-item">
-                    <h2 class="accordion-header">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">How does this work?
-                    </button>
-                    </h2>
-                    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
-                        <div class="accordion-body"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, nobis!
-                        </div>
-                    </div>
-                </div>
-                <div class="accordion-item">
-                    <h2 class="accordion-header">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree"> Why is Villa Agency the best?</button>
-                    </h2>
-                    <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
-                        <div class="accordion-body">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti, facere.</div>
-                    </div>
-                </div>
+              </div>
             </div>
-            <div class="col md-4">
-                <div class="detailsbox">
-                    <div class="detailsitem">
-                        <img src="images/layout-icon-01.png" alt="layout">
-                        <div>
-                            <h4>250 m2</h4>
-                            <p>Total Flat Space</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="detailsitem">
-                        <img src="images/contract-icon-02.png" alt="contract">
-                        <div>
-                            <h4>Contract</h4>
-                            <p>Contract Ready</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="detailsitem">
-                        <img src="images/payment-icon-03.png" alt="payment">
-                        <div>
-                            <h4>Payment</h4>
-                            <p>Payement Process</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="detailsitem">
-                        <img src="images/safety-icon-04.png" alt="safety">
-                        <div>
-                            <h4>Safety</h4>
-                            <p>24/7 Under Control</p>
-                        </div>
-                    </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#panelsStayOpen-collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="panelsStayOpen-collapseTwo"
+                >
+                  How does this work?
+                </button>
+              </h2>
+              <div
+                id="panelsStayOpen-collapseTwo"
+                class="accordion-collapse collapse"
+              >
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero,
+                  nobis!
                 </div>
+              </div>
             </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#panelsStayOpen-collapseThree"
+                  aria-expanded="false"
+                  aria-controls="panelsStayOpen-collapseThree"
+                >
+                  Why is Villa Agency the best?
+                </button>
+              </h2>
+              <div
+                id="panelsStayOpen-collapseThree"
+                class="accordion-collapse collapse"
+              >
+                <div class="accordion-body">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Corrupti, facere.
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Detailbox -->
+          <div class="col col-md-4">
+            <div class="detailsbox">
+              <div class="detailsitem">
+                <img src="images/layout-icon-01.png" alt="layout" />
+                <div>
+                  <h4>250 m2</h4>
+                  <p>Total Flat Space</p>
+                </div>
+              </div>
+              <hr />
+              <div class="detailsitem">
+                <img src="images/contract-icon-02.png" alt="contract" />
+                <div>
+                  <h4>Contract</h4>
+                  <p>Contract Ready</p>
+                </div>
+              </div>
+              <hr />
+              <div class="detailsitem">
+                <img src="images/payment-icon-03.png" alt="payment" />
+                <div>
+                  <h4>Payment</h4>
+                  <p>Payement Process</p>
+                </div>
+              </div>
+              <hr />
+              <div class="detailsitem">
+                <img src="images/safety-icon-04.png" alt="safety" />
+                <div>
+                  <h4>Safety</h4>
+                  <p>24/7 Under Control</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-    </body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
