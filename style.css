@@ -90,12 +90,12 @@ body {
 }
 .featured-section {
   background-color: whitesmoke;
-  padding: 80px 0;
+  padding: 80px;
   /* width: 100%; */
 }
 .image {
   width: 100%;
-  height: 450px;
+  height: 500px;
   object-fit: contain;
 }
 .featured {
@@ -134,7 +134,113 @@ body {
   width: 50px;
   height: 50px;
 }
-
+.video-section {
+  width: 100%;
+  height: 400px;
+  background-image: url(images/video-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+  padding-top: 30px;
+}
+.video-section h3 {
+  font-weight: bolder;
+  margin-top: 20px;
+}
+.video-section span {
+  color: orangered;
+  margin-top: 30px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.video-img {
+  position: relative;
+  margin-top: -200px;
+}
+.video-img img {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  background-position: center;
+}
+.boxes {
+  padding: 100px;
+}
+.box {
+  background-color: rgba(246, 209, 195, 0.539);
+  position: relative;
+  border-radius: 10px;
+  padding: 10px;
+  width: 230px;
+  height: 75px;
+  justify-content: center;
+}
+.box h3 {
+  color: orangered;
+  font-weight: bolder;
+  font-weight: 30px;
+  padding: 10px;
+  /* margin-left: -50px; */
+}
+.box p {
+  font-size: 15px;
+  margin-top: auto;
+  font-weight: 500;
+}
+.orangeDot {
+  background-color: orangered;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: -15px;
+  right: -10px;
+}
+.best-deal {
+  background-color: rgba(247, 243, 243, 0.642);
+  padding: 30px;
+}
+.best-deal span {
+  color: orangered;
+  font-size: 12px;
+  font-weight: bolder;
+}
+.best-deal h2 {
+  font-weight: bolder;
+  margin-top: 15px;
+}
+.buttons {
+  display: flex;
+  justify-content: end;
+  flex-wrap: wrap;
+}
+.buttons button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 15px;
+}
+.buttons button:hover {
+  background-color: orangered;
+}
+.info-box {
+  background-color: whitesmoke;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.416);
+  align-items: center;
+}
+.info-box span {
+  color: gray;
+  font-size: 15px;
+}
+.property-img {
+  object-fit: cover;
+  height: 350px;
+  width: 300px;
+}
 /* properties */
 .banner {
   position: relative;
@@ -143,7 +249,7 @@ body {
 .banner-content {
   position: absolute;
   top: 30%;
-  left: 45%;
+  left: 40%;
   color: white;
   text-align: center;
 }
@@ -151,9 +257,10 @@ body {
   background-color: whitesmoke;
   color: black;
   padding: 10px;
+  font-size: 15px;
 }
 .banner-content h1 {
-  font-weight: bolder;
+  /* font-weight: bold; */
   margin-top: 35px;
 }
 .category-buttons button {
@@ -218,4 +325,11 @@ body {
 }
 .page button:hover {
   background-color: orangered;
+}
+footer {
+  background-color: black;
+  color: white;
+  padding: 20px 20px;
+  margin-top: 50px;
+  font-size: 15px;
 }
