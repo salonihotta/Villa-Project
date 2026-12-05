@@ -203,23 +203,26 @@ body {
 }
 .best-deal span {
   color: orangered;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: bolder;
 }
 .best-deal h2 {
   font-weight: bolder;
-  margin-top: 15px;
+  margin-top: 35px;
+  font-size: 40px;
+  /* line-height: 1.5; */
 }
 .buttons {
   display: flex;
   justify-content: end;
   flex-wrap: wrap;
+  margin-top: -100px;
 }
 .buttons button {
   background-color: black;
   color: white;
   border: none;
-  padding: 10px 15px;
+  padding: 10px 25px;
   font-size: 15px;
 }
 .buttons button:hover {
@@ -227,19 +230,19 @@ body {
 }
 .info-box {
   background-color: whitesmoke;
-  padding: 15px;
+  padding: 10px;
   border-radius: 5px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.416);
   align-items: center;
 }
 .info-box span {
   color: gray;
-  font-size: 15px;
+  font-size: 10px;
 }
 .property-img {
   object-fit: cover;
-  height: 350px;
-  width: 300px;
+  height: 300px;
+  width: 250px;
 }
 /* properties */
 .banner {
