@@ -242,7 +242,29 @@ body {
 .property-img {
   object-fit: cover;
   height: 300px;
-  width: 250px;
+  width: 200px;
+  margin-bottom: 100px;
+}
+.extra-info {
+  padding-left: 10px;
+}
+.extra-info p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.properties {
+  padding: 50px;
+  margin-top: 30px;
+}
+.properties h6 {
+  color: orangered;
+  font-weight: bolder;
+  font-size: 14px;
+  text-align: center;
+}
+.properties h2 {
+  margin: 30px;
+  text-align: center;
 }
 /* properties */
 .banner {
