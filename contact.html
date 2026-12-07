@@ -10,33 +10,34 @@
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
       crossorigin="anonymous"
     />
-
     <link rel="stylesheet" href="style.css" />
   </head>
-  </head>
+
   <body>
-        <!-- Top Bar -->
+    <!-- Top Bar -->
     <div class="top-bar">
-        <div class="container d-flex justify-content-between">
-            <div class="contact-info">
-                <img src="./images/email-icon.png" alt="Email" class="text-bs-secondary-color">info@company.com
-            </div>
-            <div class="social-icons">
-                <img src="images/facebook.png" alt="facebook">
-                <img src="images/social.png" alt="Twitter">
-                <img src="images/instagram (1).png" alt="instagram">
-                <img src="images/linkedin.png" alt="LinkedIn">
-            </div>
+      <div class="container d-flex justify-content-between">
+        <div class="contact-info">
+          <img
+            src="./images/email-icon.png"
+            alt="Email"
+            class="text-bs-secondary-color"
+          />info@company.com
         </div>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="facebook" />
+          <img src="images/social.png" alt="Twitter" />
+          <img src="images/instagram (1).png" alt="instagram" />
+          <img src="images/linkedin.png" alt="LinkedIn" />
+        </div>
+      </div>
     </div>
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg bg-white">
       <div class="container">
         <a class="navbar-brand fw-bold" href="#">VILLA</a>
         <div class="navbar-nav">
-          <a class="nav-link" href="./home.html"
-            >Home</a
-          >
+          <a class="nav-link" href="./home.html">Home</a>
           <a class="nav-link" href="./properties.html">Properties</a>
           <a class="nav-link" href="./propertydetails.html">Property Details</a>
           <a class="nav-link" href="./contact.html">Contact Us</a>
@@ -49,7 +50,82 @@
         </div>
       </div>
     </nav>
-<!-- Footer -->
+    <!-- contact banner -->
+    <section class="banner">
+      <img src="images/page-heading-bg.jpg" alt="banner" />
+      <div class="banner-content">
+        <span>HOME/CONTACT US</span>
+        <h1><strong>CONTACT US</strong></h1>
+      </div>
+    </section>
+    <section class="contact-section">
+      <div class="row g-5 align-items-start">
+        <!-- left side -->
+        <div class="col-lg-6 col-md-12">
+          <div class="contact-left">
+            <span>| CONTACT US</span>
+            <h2>
+              <strong
+                >Get in Touch <br />
+                With Our Agents</strong
+              >
+            </h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat
+              voluptas, labore ex possimus adipisci fugiat eius nihil
+              consequatur minima suscipit? Lorem, ipsum dolor sit amet
+              consectetur adipisicing elit.Exercitationem quos ut, nulla
+              repudiandae id est maxime! Provident nulla rerum incidunt neque
+              eligendi.
+            </p>
+            <div class="row g-3 mt-5">
+              <div class="col-md-6 col-12">
+                <div class="contact-card d-flex align-items-center gap-2">
+                  <img src="images/phone-icon.png" alt="Phone" />
+                  <div>
+                    <h6>010-020-0298</h6>
+                    <p>Phone Number</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-3">
+              <div class="col-md-6 col-12">
+                <div class="contact-card d-flex gap-2 align-items-center">
+                  <img src="images/email-icon.png" alt="Email" />
+                  <div>
+                    <h6>info@villa.co</h6>
+                    <p>Business Email</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- right side -->
+        <div class="col-lg-4 col-md-12">
+          <div class="contact-form">
+            <form>
+              <label for="name">Full Name</label>
+              <input type="text" class="form" placeholder="Your Name..." />
+              <label for="email">Email Address</label>
+              <input type="email" class="form" placeholder="Your Email..." />
+              <label for="subject">Subject</label>
+              <input type="text" class="form" placeholder="Subject..." />
+              <label for="message">Message</label>
+              <textarea
+                name=" Message"
+                placeholder="Your Message..."
+                id=""
+              ></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
     <footer class="text-center">
       Copyright &copy; 2048 Villa Agency Co., Ltd.All rights reserved. Design:
       Saloni Hotta
