@@ -118,8 +118,9 @@ body {
 }
 .detailsbox {
   width: 100%;
-  height: 100%;
-  padding: 20px;
+  /* height: auto; */
+  margin-left: 90px;
+  padding: 5px 20px;
   border-radius: 5px;
   background-color: white;
   box-shadow: 0 0 20px #00000094;
@@ -127,13 +128,21 @@ body {
 .detailsitem {
   display: flex;
   align-items: center;
-  padding: 10px 0;
-  gap: 10px;
+  padding: 7px;
+  gap: 5px;
   width: 100%;
 }
 .detailsitem img {
   width: 50px;
   height: 50px;
+}
+.detailsitem h6 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+.detailsitem p {
+  margin: 0;
 }
 /* video section */
 .video-section {
@@ -468,4 +477,36 @@ footer {
   height: 350px;
   object-fit: cover;
   margin-left: 60px;
+}
+/* single property */
+.property-section {
+  /* padding-bottom: 70px;
+  padding-top: 70px; */
+  padding: 70px 100px;
+}
+.single-property img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+.single-property span {
+  background-color: rgba(247, 196, 178, 0.717);
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-top: 50px;
+  font-size: 13px;
+}
+.single-property h5 {
+  font-size: 20px;
+  font-weight: bolder;
+  margin-top: 15px;
+}
+.property-desc {
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 15px;
+  line-height: 2;
+}
+.property-desc p {
+  margin-bottom: 30px;
 }
